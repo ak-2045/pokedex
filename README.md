@@ -6,7 +6,7 @@ Let us face it, keeping track of hundreds of magical creatures that can freeze y
 
 ## What is a pokédex?
 
-A pokédex (and yes, that accented "é" is very important) is the ultimate digital catalog for a Pokémon trainer. It registers, identifies, and exposes detailed biological and combat info for every species you encounter. Think of it as a fancy Wikipedia, but it helps you survive in the wild.
+A pokédex is the ultimate digital catalog for a Pokémon trainer. It registers, identifies, and exposes detailed biological and combat info for every species you encounter. Think of it as a fancy Wikipedia, but it helps you survive in the wild.
 
 You can inspect the live app here: [(https://your-pokedex-site.netlify.app](https://your-pokedex-site.netlify.app)
 
