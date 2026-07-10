@@ -8,7 +8,7 @@ Let us face it, keeping track of hundreds of magical creatures that can freeze y
 
 A pokédex is the ultimate digital catalog for a Pokémon trainer. It registers, identifies, and exposes detailed biological and combat info for every species you encounter. Think of it as a fancy Wikipedia, but it helps you survive in the wild.
 
-You can inspect the live app here: [(https://your-pokedex-site.netlify.app](https://your-pokedex-site.netlify.app)
+You can inspect the live app here: [https://pokedex-ak2045.netlify.app](https://pokedex-ak2045.netlify.app)
 
 ---
 
